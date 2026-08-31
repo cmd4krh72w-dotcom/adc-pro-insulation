@@ -88,7 +88,7 @@ document.getElementById("estimateForm").addEventListener("submit", (event) => {
   const body = lang === "es"
     ? `Nombre: ${data.get("name")}\nTeléfono: ${data.get("phone")}\nCorreo: ${data.get("email")}\nServicio: ${data.get("service")}\n\nProyecto:\n${data.get("message")}`
     : `Name: ${data.get("name")}\nPhone: ${data.get("phone")}\nEmail: ${data.get("email")}\nService: ${data.get("service")}\n\nProject:\n${data.get("message")}`;
-  window.location.href = `mailto:adcinsolation2026@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  window.location.href = `mailto:adcinsulation2026@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 });
 
 document.getElementById("year").textContent = new Date().getFullYear();
